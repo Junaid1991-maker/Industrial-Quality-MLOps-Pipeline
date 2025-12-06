@@ -1,0 +1,22 @@
+Python artifacts
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+
+Data and Model artifacts
+
+*.pkl
+prediction_log.csv  # Don't track live data
+model.pkl           # Don't track large model binaries
+.ipynb_checkpoints
+
+IDE and OS artifacts
+
+.vscode/
+.DS_Store
+Thumbs.db
